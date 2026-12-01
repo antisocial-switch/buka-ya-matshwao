@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Buka Ya Matshwao · Learner's Theory</title>
+<meta name="description" content="Study app for the Botswana learner's licence theory book: read every lesson, flashcards, quizzes, the test sheet and a road-sign picture gallery. Works offline.">
+<meta name="theme-color" content="#14202e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="shell">
+  <nav class="nav" id="nav" aria-label="Sections">
+    <a class="brand" href="#/" aria-label="Buka Ya Matshwao home"><span class="lplate" aria-hidden="true">L</span><span class="brand-t">Buka Ya<br>Matshwao</span></a>
+    <a href="#/" data-nav="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg><span>Home</span></a>
+    <a href="#/learn" data-nav="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1z M12 6v14"/></svg><span>Learn</span></a>
+    <a href="#/cards" data-nav="cards"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h12v14H7z M4 7v13h12"/></svg><span>Cards</span></a>
+    <a href="#/quiz" data-nav="quiz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9a3 3 0 1 1 4 2.8c-.7.3-1 .9-1 1.6V15 M12 18.5v.5"/><circle cx="12" cy="12" r="9.5"/></svg><span>Quiz</span></a>
+    <a href="#/test" data-nav="test"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z M9 12l2 2 4-4 M9 18h7"/></svg><span>Test</span></a>
+    <a href="#/signs" data-nav="signs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 22 20H2z M12 10v4 M12 17v.5"/></svg><span>Signs</span></a>
+    <a href="#/progress" data-nav="progress" class="nav-wide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10 M10 20V4 M16 20v-7 M22 20H2"/></svg><span>Progress</span></a>
+  </nav>
+  <main id="view" tabindex="-1"><p class="loading">Loading…</p></main>
+</div>
+<div id="modal" class="modal" hidden></div>
+<script src="js/data/questions.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
